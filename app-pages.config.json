@@ -87,7 +87,8 @@
         "src": "../assets/apps/open-noise/device-demo.mp4",
         "poster": "../assets/apps/open-noise/screens/01-ready.jpg",
         "label": "Historical video · October 2026",
-        "description": "Archived October 2026 demonstration on a real iPhone. It predates the saved-routine and Finish gently workflow shown above and the replacement Rain and Ocean recordings."
+        "description": "Archived October 2026 demonstration on a real iPhone. It predates the saved-routine and Finish gently workflow shown above and the replacement Rain and Ocean recordings.",
+        "heading": "An earlier version of Open Noise."
       },
       "fixes": [
         {
@@ -588,32 +589,33 @@
       "slug": "open-bubble",
       "launchNumber": 12,
       "submittedDate": "2026-10-16",
-      "tinyDescription": "A calm bubble shooter in sessions. See what pops before you shoot.",
+      "tinyDescription": "Preview a shot, then tap Shoot. Play in sessions with messages before the end.",
       "fallbackStatus": "Waiting for Review",
       "fallbackNext": "Wait for Apple's review decision.",
-      "reviewLine": "We read 15,619 App Store reviews of 23 bubble shooters. These complaints kept coming up.",
+      "reviewLine": "Our October 2026 audit covered 15,619 entries in the recorded App Store review feeds for 23 bubble shooters. These historical complaints informed the workflow.",
       "screenshots": [
         {
           "src": "../assets/apps/open-bubble/screens/01-preview.jpg",
           "alt": "Aiming: a dotted path, a dashed landing square and outlined bubbles that will pop; first session message under the board",
-          "caption": "See what pops before you shoot."
+          "caption": "Earlier build (October 2026): See what pops before you shoot."
         },
         {
           "src": "../assets/apps/open-bubble/screens/02-ready.jpg",
           "alt": "Ready for your session? with a Start button",
-          "caption": "A session, with no clock."
+          "caption": "Earlier build (October 2026): A session, with no clock."
         },
         {
           "src": "../assets/apps/open-bubble/screens/03-heart.jpg",
           "alt": "A heart scene made of bubbles with the shot preview",
-          "caption": "Random scenes, not levels."
+          "caption": "Earlier build (October 2026): Random scenes, not levels."
         }
       ],
       "video": {
         "src": "../assets/apps/open-bubble/device-demo.mp4",
         "poster": "../assets/apps/open-bubble/screens/01-preview.jpg",
-        "label": "133 second walkthrough",
-        "description": "In the iOS Simulator, silent: aim and shoot, undo, swap the next bubble, the last two session messages, the session ending after the last shot, and a new session."
+        "label": "Earlier build · October 2026",
+        "description": "Archived, silent iOS Simulator walkthrough from October 16, 2026: aim, shoot, undo, swap, session messages and the ending. It predates the current Swap accessibility and interrupted-shot recovery changes.",
+        "heading": "An earlier version in Simulator."
       },
       "fixes": [
         {
@@ -638,7 +640,7 @@
           "quote": "any pop up makes it overstimulating",
           "source": "Bubble Shooter - Panda Pop!",
           "sourceUrl": "https://apps.apple.com/us/app/id700970012",
-          "fix": "No pop-ups. Three short session messages sit in a fixed line under the board."
+          "fix": "Session messages appear in a fixed area under the board, without interrupting play with a pop-up."
         },
         {
           "quote": "A few colours are hard to differentiate if you’re colourblind like I am.",
@@ -650,7 +652,7 @@
           "quote": "Used to love this game but it froze so I had to delete.",
           "source": "Bubble Mags - bubble shooter",
           "sourceUrl": "https://apps.apple.com/us/app/id487208855",
-          "fix": "It saves after every shot on your iPhone, so nothing is lost if it closes."
+          "fix": "The scene and session progress are saved locally after a completed shot and when the app moves to the background. Undo is available during the current play session."
         }
       ]
     }

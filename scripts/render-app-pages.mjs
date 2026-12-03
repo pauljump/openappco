@@ -76,7 +76,7 @@ function video(page) {
   if (!page.video) return '';
   return `<section aria-labelledby="video">
   <p class="section-kicker">${esc(page.video.label)}</p>
-  <h2 id="video">On a real iPhone.</h2>
+  <h2 id="video">${esc(page.video.heading || 'On a real iPhone.')}</h2>
   <p>${esc(page.video.description)}</p>
   <div class="video-frame"><video controls muted playsinline preload="metadata" poster="${esc(page.video.poster)}"><source src="${esc(page.video.src)}" type="video/mp4">Your browser does not support the demo video.</video></div>
 </section>`;
