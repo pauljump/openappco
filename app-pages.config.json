@@ -58,28 +58,52 @@
       "slug": "open-noise",
       "launchNumber": 3,
       "submittedDate": "2026-10-09",
-      "tinyDescription": "White, brown, and ocean noise with no timer limit.",
+      "tinyDescription": "See your saved sound routine, finish it gently when you're ready, or stop immediately.",
       "fallbackStatus": "Waiting for Review",
       "fallbackNext": "Wait for Apple's review decision.",
       "screenshots": [
-        {"src": "../assets/apps/open-noise/screens/01-ready.jpg", "alt": "Open Noise ready screen", "caption": "Open ready, then choose a sound."},
-        {"src": "../assets/apps/open-noise/screens/02-white.jpg", "alt": "Open Noise white-noise screen", "caption": "White noise with direct controls."},
-        {"src": "../assets/apps/open-noise/screens/03-ocean.jpg", "alt": "Open Noise ocean sound screen", "caption": "Ocean sound without a timer limit."}
+        {
+          "src": "../assets/apps/open-noise/screens/build-15/01-remembered-routine.png",
+          "alt": "Ready to play with Brown noise at 40 percent, Rain at 20 percent, a saved 90-minute routine and a 30-second ending",
+          "caption": "Build 15 on iPhone simulator: see both sounds and the saved plan before Play."
+        },
+        {
+          "src": "../assets/apps/open-noise/screens/build-15/02-locked-routine.png",
+          "alt": "The same saved sound plan remains visible with settings locked and the Play control available",
+          "caption": "Keep the saved plan visible while its editing controls are locked."
+        },
+        {
+          "src": "../assets/apps/open-noise/screens/build-15/03-getting-quieter.png",
+          "alt": "Getting quieter with settings locked, 29 seconds remaining and the Stop control visible",
+          "caption": "Getting quieter, with time remaining and Stop available immediately."
+        },
+        {
+          "src": "../assets/apps/open-noise/screens/build-15/04-routine-finished.png",
+          "alt": "Routine finished with both saved sounds, a 90-minute plan, a 15-second ending and Play ready",
+          "caption": "Routine finished. Play starts a fresh routine. This separate session uses a 15-second ending."
+        }
       ],
       "video": {
         "src": "../assets/apps/open-noise/device-demo.mp4",
         "poster": "../assets/apps/open-noise/screens/01-ready.jpg",
-        "label": "Physical-device check",
-        "description": "The submitted build running on a real iPhone."
+        "label": "Historical video · October 2026",
+        "description": "Archived October 2026 demonstration on a real iPhone. It predates the saved-routine and Finish gently workflow shown above and the replacement Rain and Ocean recordings."
       },
       "fixes": [
         {
-          "quote": "This app literally needs you to pay or else you only have a five minute limit",
-          "source": "Noise Machine",
-          "sourceUrl": "https://apps.apple.com/us/app/noise-machine-brown-white/id1261956119",
-          "fix": "White, brown, and ocean noise run without a five-minute limit, subscription, or unlock."
+          "quote": "for my white noise to fade out incrementally after eight hours of playing",
+          "source": "Sleep Sounds by Sleep Pillow (2019 review)",
+          "sourceUrl": "https://apps.apple.com/app/id410606661",
+          "fix": "Save a custom routine up to 24 hours, with an optional 15-, 30- or 60-second ending included in the total time."
+        },
+        {
+          "quote": "for some reason the timer has decided to reset itself",
+          "source": "BetterSleep (2019 review)",
+          "sourceUrl": "https://apps.apple.com/app/id314498713",
+          "fix": "Paused Play keeps the existing deadline. Finish gently fades from the current level without extending an earlier timer. Changing the duration while playing deliberately starts a new countdown."
         }
-      ]
+      ],
+      "reviewLine": "These historical 2019 reviews were reread on November 25, 2026. The source audit captured public Apple review feeds on October 15, 2026 in the US, Canada, UK and Australia, sorted by most recent and most helpful, up to Apple's ten-page limit. The sample is not every lifetime or worldwide review, and these quotes are not current competitor tests."
     },
     {
       "slug": "open-metronome",
