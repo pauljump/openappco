@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-25T06:00:25.757Z",
+  "generated": "2026-12-03T18:51:01.013Z",
   "apps": [
     {
       "slug": "open-beacon",
@@ -236,7 +236,7 @@
       "launchNumber": 3,
       "issue": 3,
       "name": "Open Noise",
-      "tagline": "White, brown, and ocean noise with no timer limit.",
+      "tagline": "See your saved sound routine, finish it gently when you're ready, or stop immediately.",
       "ascId": "6820576119",
       "bundleId": "com.opennoise.app",
       "origin": {
