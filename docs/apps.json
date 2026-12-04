@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T04:12:21.561Z",
+  "generated": "2026-12-04T04:13:36.311Z",
   "apps": [
     {
       "slug": "open-beacon",
@@ -253,10 +253,10 @@
       "issueUrl": "https://github.com/pauljump/openappco/issues/3",
       "label": "status:in-review",
       "status": "In review",
-      "stage": "changes",
-      "ascState": "REJECTED",
-      "ascChecked": "2026-10-16",
-      "next": "Address Apple's review feedback for version 1.0.0, then resubmit.",
+      "stage": "submitted",
+      "ascState": "WAITING_FOR_REVIEW",
+      "ascChecked": "2026-12-03",
+      "next": "Await Apple review of version 1.0.0 (build 17).",
       "likes": 0,
       "store": null,
       "hasShot": true,
