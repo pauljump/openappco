@@ -58,36 +58,41 @@
       "slug": "open-noise",
       "launchNumber": 3,
       "submittedDate": "2026-10-09",
-      "tinyDescription": "See your saved sound routine, finish it gently when you're ready, or stop immediately.",
+      "tinyDescription": "Choose one of five sounds, set its level, and play. Save a timer or finish gently when you're ready.",
       "fallbackStatus": "Waiting for Review",
       "fallbackNext": "Wait for Apple's review decision.",
       "screenshots": [
         {
-          "src": "../assets/apps/open-noise/screens/build-15/01-remembered-routine.png",
-          "alt": "Ready to play with Brown noise at 40 percent, Rain at 20 percent, a saved 90-minute routine and a 30-second ending",
-          "caption": "Build 15 on iPhone simulator: see both sounds and the saved plan before Play."
+          "src": "../assets/apps/open-noise/screens/build-17/01-remembered-routine.png",
+          "alt": "Ready to play with Brown noise at 40 percent, a saved 90-minute routine and a 30-second ending; one sound, one level and Play are visible.",
+          "caption": "Build 17 on iPhone simulator · One sound, one level and a saved routine."
         },
         {
-          "src": "../assets/apps/open-noise/screens/build-15/02-locked-routine.png",
-          "alt": "The same saved sound plan remains visible with settings locked and the Play control available",
-          "caption": "Keep the saved plan visible while its editing controls are locked."
+          "src": "../assets/apps/open-noise/screens/build-17/02-choose-one-sound.png",
+          "alt": "Change sound picker showing White noise, Pink noise, Brown noise, Rain and Ocean, with Ocean selected.",
+          "caption": "Build 17 on iPhone simulator · Five choices, with Ocean selected."
         },
         {
-          "src": "../assets/apps/open-noise/screens/build-15/03-getting-quieter.png",
-          "alt": "Getting quieter with settings locked, 29 seconds remaining and the Stop control visible",
-          "caption": "Getting quieter, with time remaining and Stop available immediately."
+          "src": "../assets/apps/open-noise/screens/build-17/03-locked-routine.png",
+          "alt": "Settings locked with Brown noise at 40 percent, the saved 90-minute routine, a 30-second ending and Play visible.",
+          "caption": "Build 17 on iPhone simulator · The saved routine stays visible while locked."
         },
         {
-          "src": "../assets/apps/open-noise/screens/build-15/04-routine-finished.png",
-          "alt": "Routine finished with both saved sounds, a 90-minute plan, a 15-second ending and Play ready",
-          "caption": "Routine finished. Play starts a fresh routine. This separate session uses a 15-second ending."
+          "src": "../assets/apps/open-noise/screens/build-17/04-getting-quieter.png",
+          "alt": "Getting quieter with Brown noise, a 30-second ending, 29 seconds remaining and Stop visible while settings are locked.",
+          "caption": "Build 17 on iPhone simulator · Getting quieter, with Stop still available."
+        },
+        {
+          "src": "../assets/apps/open-noise/screens/build-17/05-routine-finished.png",
+          "alt": "Routine finished with Brown noise at 40 percent, a saved 90-minute routine, a 15-second ending and Play ready.",
+          "caption": "Build 17 on iPhone simulator · A separate routine with a 15-second ending has finished."
         }
       ],
       "video": {
         "src": "../assets/apps/open-noise/device-demo.mp4",
         "poster": "../assets/apps/open-noise/screens/01-ready.jpg",
         "label": "Historical video · October 2026",
-        "description": "Archived October 2026 demonstration on a real iPhone. It predates the saved-routine and Finish gently workflow shown above and the replacement Rain and Ocean recordings.",
+        "description": "Archived October 2026 demonstration on a real iPhone. It predates saved routines, Finish gently, and the replacement Rain and Ocean recordings.",
         "heading": "An earlier version of Open Noise."
       },
       "fixes": [
