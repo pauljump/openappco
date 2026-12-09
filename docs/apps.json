@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T04:13:36.311Z",
+  "generated": "2026-12-09T00:47:20.721Z",
   "apps": [
     {
       "slug": "open-beacon",
@@ -122,11 +122,7 @@
       "ascChecked": "2026-10-25",
       "next": "Live on the App Store. Collect feedback and maintain.",
       "likes": 0,
-      "store": {
-        "url": "https://apps.apple.com/us/app/open-dice-roller-simulator/id6822451773",
-        "version": "1.0.1",
-        "released": "2026-10-25T23:09:02Z"
-      },
+      "store": null,
       "hasShot": true,
       "hasIcon": true
     },
@@ -188,11 +184,7 @@
       "ascChecked": "2026-10-25",
       "next": "Live on the App Store. Collect feedback and maintain.",
       "likes": 0,
-      "store": {
-        "url": "https://apps.apple.com/us/app/open-flashcards-study-cards/id6821626941",
-        "version": "1.0.1",
-        "released": "2026-10-25T19:50:44Z"
-      },
+      "store": null,
       "hasShot": true,
       "hasIcon": true
     },
@@ -223,11 +215,7 @@
       "ascChecked": "2026-11-02",
       "next": "Live on the App Store. Collect feedback and maintain.",
       "likes": 0,
-      "store": {
-        "url": "https://apps.apple.com/us/app/open-metronome-tempo-beats/id6821184769",
-        "version": "1.0.0",
-        "released": "2026-11-02T05:48:17Z"
-      },
+      "store": null,
       "hasShot": true,
       "hasIcon": true
     },
