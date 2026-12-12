@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Open Cipher support</title>
+<style>body{font:18px/1.65 system-ui;max-width:760px;margin:40px auto;padding:0 24px;color:#192929;background:#f3ebdd}a{color:#025353}h1,h2{line-height:1.2}</style>
+</head>
+<body><main>
+<h1>Open Cipher support</h1>
+<p>Follow one word and try a separate key without losing your stable guesses.</p>
+<ol>
+<li>Create a workspace and enter your A–Z substitution puzzle, or try the original practice puzzle. Spaces, case, numbers and punctuation stay as entered.</li>
+<li>Start a trial to copy the stable key. Choose a letter from the current word and a guessed letter. Preview this guess names any old mapping it replaces and any competing mapping it clears. Cancel leaves the key unchanged.</li>
+<li>Apply to trial changes that cipher letter everywhere. The stable key stays unchanged. Compare whole text and keys shows both readings. Underscores in readings mean unassigned letters; no answer is checked.</li>
+<li>Review and keep trial replaces the stable key only after confirmation. Discard trial returns to the stable key. Undo restores the previous working state, including its selected word. The latest 20 changes survive relaunch. Moving between words does not consume Undo.</li>
+<li>Checkpoints save both keys and the current word. Review restoration before applying it; Undo can recover the replaced state. Checkpoint deletion is confirmed separately and cannot be undone.</li>
+<li>Export workspace file makes an editable backup with checkpoints and history. Import the .opencipher file through Files to add a separate workspace. Preview PDF includes source text, both readings and mappings; a PDF is not an editable backup.</li>
+</ol>
+<h2>Limits and recovery</h2>
+<p>Up to 30 workspaces, 4,000 characters and 500 words per puzzle, 12 checkpoints and 20 Undo entries. A word is a run of A–Z letters. Each cipher letter maps to a different guessed A–Z letter; other alphabets and combining accents are rejected without changing the source. Imports must be at most 8 MiB. There is no automatic solver, dictionary or correctness check.</p>
+<p>Source text is fixed after creation. Make a corrected copy prefills a new workspace with the text and no guesses. A filled key does not mean a puzzle is solved.</p>
+<p>If saving fails, the previous saved state is unchanged. Retry or discard the unsaved change. If the library cannot be read, export a recovery file before starting empty; the original is also retained locally. A recovery library is not a normal single-workspace import. Contact support for help.</p>
+<p>Shared files contain entered text and guesses; editable files also include earlier working states. Keep a backup before deleting a workspace or removing the app. <a href="../privacy/">Privacy policy</a>.</p>
+<p><a href="mailto:support@openappco.com">support@openappco.com</a></p>
+</main></body></html>
