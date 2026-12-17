@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T11:30:19.312Z",
+  "generated": "2026-12-17T13:14:30.466Z",
   "apps": [
     {
       "slug": "open-beacon",
@@ -394,7 +394,11 @@
       "ascChecked": "2026-12-17",
       "next": "Live on the App Store. Collect feedback and maintain.",
       "likes": 0,
-      "store": null,
+      "store": {
+        "url": "https://apps.apple.com/us/app/open-tuner/id6822714309",
+        "version": "1.0.0",
+        "released": "2026-12-17T11:20:51Z"
+      },
       "hasShot": true,
       "hasIcon": true
     }
