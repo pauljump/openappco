@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T09:42:31.201Z",
+  "generated": "2026-12-19T00:34:13.469Z",
   "apps": [
     {
       "slug": "open-beacon",
@@ -27,11 +27,7 @@
       "ascChecked": "2026-12-17",
       "next": "Live on the App Store. Collect feedback and maintain.",
       "likes": 0,
-      "store": {
-        "url": "https://apps.apple.com/us/app/open-beacon-device-finder/id6823219881",
-        "version": "1.0.0",
-        "released": "2026-12-18T02:03:37Z"
-      },
+      "store": null,
       "hasShot": true,
       "hasIcon": true
     },

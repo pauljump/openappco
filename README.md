@@ -12,7 +12,7 @@ names such as Open Piano, Open Noise, and Open Tally.
 <!-- apps:start -->
 | App | Status |
 | --- | --- |
-| [Open Beacon](https://github.com/pauljump/openappco/issues/19) | [Live](https://apps.apple.com/us/app/open-beacon-device-finder/id6823219881) |
+| [Open Beacon](https://github.com/pauljump/openappco/issues/19) | Live |
 | [Open Breath](https://github.com/pauljump/openappco/issues/8) | [Live](https://apps.apple.com/us/app/open-breath-breathing-timer/id6821446626) |
 | [Open Bubble](https://github.com/pauljump/openappco/issues/20) | In review |
 | [Open Dice](https://github.com/pauljump/openappco/issues/18) | [Live](https://apps.apple.com/us/app/open-dice-roller-simulator/id6822451773) |
