@@ -48,8 +48,13 @@
         {
           "src": "assets/history/open-piano-1.0.jpg",
           "label": "First build sent to Apple, October"
+        },
+        {
+          "src": "assets/history/open-piano-1.1.0.jpg",
+          "label": "1.1.0"
         }
-      ]
+      ],
+      "oldIcon": "assets/history/open-piano-logo-1.0.png"
     },
     {
       "slug": "open-tally",
@@ -101,8 +106,13 @@
         {
           "src": "assets/history/open-tally-1.0.jpg",
           "label": "1.0.0"
+        },
+        {
+          "src": "assets/history/open-tally-1.1.0.jpg",
+          "label": "1.1.0"
         }
-      ]
+      ],
+      "oldIcon": "assets/history/open-tally-logo-1.0.png"
     },
     {
       "slug": "open-metronome",
@@ -146,8 +156,13 @@
         {
           "src": "assets/history/open-metronome-1.0.jpg",
           "label": "First build sent to Apple, October"
+        },
+        {
+          "src": "assets/history/open-metronome-1.1.0.jpg",
+          "label": "1.1.0"
         }
-      ]
+      ],
+      "oldIcon": "assets/history/open-metronome-logo-1.0.png"
     },
     {
       "slug": "open-breath",
@@ -201,8 +216,13 @@
         {
           "src": "assets/history/open-breath-1.0.1.jpg",
           "label": "1.0.1"
+        },
+        {
+          "src": "assets/history/open-breath-1.1.0.jpg",
+          "label": "1.1.0"
         }
-      ]
+      ],
+      "oldIcon": "assets/history/open-breath-logo-1.0.png"
     },
     {
       "slug": "open-flashcards",
@@ -242,8 +262,13 @@
         {
           "src": "assets/history/open-flashcards-1.0.jpg",
           "label": "1.0.0"
+        },
+        {
+          "src": "assets/history/open-flashcards-1.1.0.jpg",
+          "label": "1.1.0"
         }
-      ]
+      ],
+      "oldIcon": "assets/history/open-flashcards-logo-1.0.png"
     },
     {
       "slug": "open-reader",
@@ -283,8 +308,13 @@
         {
           "src": "assets/history/open-reader-1.0.jpg",
           "label": "1.0.0"
+        },
+        {
+          "src": "assets/history/open-reader-1.1.0.jpg",
+          "label": "1.1.0"
         }
-      ]
+      ],
+      "oldIcon": "assets/history/open-reader-logo-1.0.png"
     },
     {
       "slug": "open-dice",
@@ -324,8 +354,13 @@
         {
           "src": "assets/history/open-dice-1.0.jpg",
           "label": "1.0.0"
+        },
+        {
+          "src": "assets/history/open-dice-1.1.0.jpg",
+          "label": "1.1.0"
         }
-      ]
+      ],
+      "oldIcon": "assets/history/open-dice-logo-1.0.png"
     },
     {
       "slug": "open-tuner",
@@ -383,8 +418,13 @@
         {
           "src": "assets/history/open-tuner-1.0.0.jpg",
           "label": "1.0.0"
+        },
+        {
+          "src": "assets/history/open-tuner-1.1.0.jpg",
+          "label": "1.1.0"
         }
-      ]
+      ],
+      "oldIcon": "assets/history/open-tuner-logo-1.0.png"
     },
     {
       "slug": "open-beacon",
@@ -429,8 +469,13 @@
         {
           "src": "assets/history/open-beacon-1.0.jpg",
           "label": "First build sent to Apple, October"
+        },
+        {
+          "src": "assets/history/open-beacon-1.1.0.jpg",
+          "label": "1.1.0"
         }
-      ]
+      ],
+      "oldIcon": "assets/history/open-beacon-logo-1.0.png"
     },
     {
       "slug": "open-brush",
@@ -460,7 +505,13 @@
           "text": "You can start the guide on this device from the welcome screen. Apple TV setup is still there when you want it."
         }
       ],
-      "looks": []
+      "looks": [
+        {
+          "src": "assets/history/open-brush-1.1.0.jpg",
+          "label": "1.1.0"
+        }
+      ],
+      "oldIcon": "assets/history/open-brush-logo-1.0.png"
     },
     {
       "slug": "open-shelf",
@@ -490,14 +541,20 @@
           "text": "See a cover, copy label and loan details together in your library. Add a book by hand or start a barcode scan from the first screen."
         }
       ],
-      "looks": []
+      "looks": [
+        {
+          "src": "assets/history/open-shelf-1.1.0.jpg",
+          "label": "1.1.0"
+        }
+      ],
+      "oldIcon": "assets/history/open-shelf-logo-1.0.png"
     },
     {
       "slug": "open-cipher",
       "name": "Open Cipher",
       "ascId": "6832265880",
       "store": "https://apps.apple.com/us/app/id6832265880",
-      "icon": null,
+      "icon": "assets/apps/open-cipher/icon.png",
       "page": null,
       "job": "A workspace for letter-substitution puzzles. Try a key without losing your good guesses.",
       "summary": "One of four apps that all came out on December 12.",
@@ -515,14 +572,19 @@
           "text": "Each saved puzzle has its own card showing your word number and whether you have a trial open. A new start screen helps you try your first puzzle."
         }
       ],
-      "looks": []
+      "looks": [
+        {
+          "src": "assets/history/open-cipher-1.1.0.jpg",
+          "label": "1.1.0"
+        }
+      ]
     },
     {
       "slug": "open-beads",
       "name": "Open Beads",
       "ascId": "6832262658",
       "store": "https://apps.apple.com/us/app/id6832262658",
-      "icon": null,
+      "icon": "assets/apps/open-beads/icon.png",
       "page": null,
       "job": "Follow a pixel bead pattern, one run of beads at a time.",
       "summary": "One of four apps that all came out on December 12.",
@@ -546,14 +608,19 @@
           "text": "Each saved pattern shows a miniature of the design, a progress bar and the run to resume. Import options tuck away once you have a pattern."
         }
       ],
-      "looks": []
+      "looks": [
+        {
+          "src": "assets/history/open-beads-1.1.0.jpg",
+          "label": "1.1.0"
+        }
+      ]
     },
     {
       "slug": "open-umpire",
       "name": "Open Umpire",
       "ascId": "6831038546",
       "store": "https://apps.apple.com/us/app/id6831038546",
-      "icon": null,
+      "icon": "assets/apps/open-umpire/icon.png",
       "page": null,
       "job": "A baseball counter for balls, strikes, outs and the score.",
       "summary": "One of four apps that all came out on December 12.",
@@ -577,7 +644,12 @@
           "text": "See balls, strikes and outs as both numbers and dots. The scoreboard keeps both teams together and separates corrections from changing the half inning."
         }
       ],
-      "looks": []
+      "looks": [
+        {
+          "src": "assets/history/open-umpire-1.1.0.jpg",
+          "label": "1.1.0"
+        }
+      ]
     }
   ]
 }

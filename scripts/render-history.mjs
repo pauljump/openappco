@@ -11,7 +11,7 @@ const day = date => new Date(`${date}T12:00:00Z`).toLocaleDateString('en-US', { 
 const names = { submitted: 'Sent to Apple', changes: 'Sent back', live: 'On the App Store' };
 
 for (const app of apps) {
-  for (const file of [app.icon, ...app.looks.map(look => look.src)].filter(Boolean)) {
+  for (const file of [app.icon, app.oldIcon, ...app.looks.map(look => look.src)].filter(Boolean)) {
     if (!existsSync(resolve(root, 'docs', file))) throw new Error(`${app.slug}: missing docs/${file}`);
   }
   if (app.events.some((event, i) => i && event.date < app.events[i - 1].date)) throw new Error(`${app.slug}: events out of order`);
@@ -25,12 +25,13 @@ function event(item) {
 function section(app) {
   const icon = app.icon ? `<img src="../${esc(app.icon)}" alt="" width="64" height="64">` : `<span class="t-icon" aria-hidden="true">${esc(app.name.replace('Open ', '')[0])}</span>`;
   const looks = app.looks.length ? `<div class="looks">${app.looks.map(look => `<figure><img src="../${esc(look.src)}" alt="${esc(app.name)}, ${esc(look.label)}" loading="lazy"><figcaption>${esc(look.label)}</figcaption></figure>`).join('')}</div>` : '';
+  const logos = app.oldIcon ? `<div class="logos"><figure><img src="../${esc(app.oldIcon)}" alt="${esc(app.name)}, logo before ${esc(run.version)}" loading="lazy"><figcaption>Logo before ${esc(run.version)}</figcaption></figure><figure><img src="../${esc(app.icon)}" alt="${esc(app.name)}, logo from ${esc(run.version)}" loading="lazy"><figcaption>From ${esc(run.version)}</figcaption></figure></div>` : '';
   // One picture sits beside the timeline; several run in a strip under it, oldest first.
   const beside = app.looks.length === 1;
   return `<section class="life" id="${esc(app.slug)}" data-asc-id="${esc(app.ascId)}">
   <header>${icon}<div><h2>${esc(app.name)}</h2><p class="tagline">${esc(app.job)}</p></div></header>
   <div class="life-grid">
-    <div class="life-why"><h3>Why it exists</h3><p>${esc(app.why)}</p><p><a class="get store" href="${esc(app.store)}" rel="noopener">Get the app</a>${app.page ? ` <a class="life-more" href="../${esc(app.page)}">More about it</a>` : ''}</p>${beside ? looks : ''}</div>
+    <div class="life-why"><h3>Why it exists</h3><p>${esc(app.why)}</p><p><a class="get store" href="${esc(app.store)}" rel="noopener">Get the app</a>${app.page ? ` <a class="life-more" href="../${esc(app.page)}">More about it</a>` : ''}</p>${logos}${beside ? looks : ''}</div>
     <ol class="events">${app.events.map(event).join('\n')}</ol>
   </div>
   ${beside ? '' : looks}
