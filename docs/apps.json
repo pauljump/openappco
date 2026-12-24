@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T15:31:09.516Z",
+  "generated": "2026-12-24T16:01:07.065Z",
   "apps": [
     {
       "slug": "open-beacon",
@@ -58,9 +58,9 @@
       "label": "status:live",
       "status": "Live",
       "stage": "live",
-      "ascState": "READY_FOR_SALE",
-      "ascChecked": "2026-10-25",
-      "next": "Live on the App Store. Collect feedback and maintain.",
+      "ascState": "WAITING_FOR_REVIEW",
+      "ascChecked": "2026-12-24",
+      "next": "Await Apple review of version 1.1.0 (build 13).",
       "likes": 0,
       "store": {
         "url": "https://apps.apple.com/us/app/open-breath-breathing-timer/id6821446626",
@@ -122,9 +122,9 @@
       "label": "status:live",
       "status": "Live",
       "stage": "live",
-      "ascState": "READY_FOR_REVIEW",
+      "ascState": "WAITING_FOR_REVIEW",
       "ascChecked": "2026-12-24",
-      "next": "Live on the App Store. Collect feedback and maintain.",
+      "next": "Await Apple review of version 1.1.0 (build 4).",
       "likes": 0,
       "store": {
         "url": "https://apps.apple.com/us/app/open-dice-roller-simulator/id6822451773",
@@ -290,9 +290,9 @@
       "label": "status:live",
       "status": "Live",
       "stage": "live",
-      "ascState": "READY_FOR_SALE",
-      "ascChecked": "2026-11-02",
-      "next": "Live on the App Store. Collect feedback and maintain.",
+      "ascState": "WAITING_FOR_REVIEW",
+      "ascChecked": "2026-12-24",
+      "next": "Await Apple review of version 1.1.0 (build 12).",
       "likes": 0,
       "store": {
         "url": "https://apps.apple.com/us/app/open-piano/id6804585543",
@@ -325,9 +325,9 @@
       "label": "status:live",
       "status": "Live",
       "stage": "live",
-      "ascState": "READY_FOR_SALE",
-      "ascChecked": "2026-10-25",
-      "next": "Live on the App Store. Collect feedback and maintain.",
+      "ascState": "WAITING_FOR_REVIEW",
+      "ascChecked": "2026-12-24",
+      "next": "Await Apple review of version 1.1.0 (build 5).",
       "likes": 0,
       "store": {
         "url": "https://apps.apple.com/us/app/open-reader-epub-pdf/id6822322830",
@@ -360,9 +360,9 @@
       "label": "status:live",
       "status": "Live",
       "stage": "live",
-      "ascState": "READY_FOR_SALE",
-      "ascChecked": "2026-10-25",
-      "next": "Live on the App Store. Collect feedback and maintain.",
+      "ascState": "WAITING_FOR_REVIEW",
+      "ascChecked": "2026-12-24",
+      "next": "Await Apple review of version 1.1.0 (build 9).",
       "likes": 0,
       "store": {
         "url": "https://apps.apple.com/us/app/open-tally-counter-clicker/id6820183055",
