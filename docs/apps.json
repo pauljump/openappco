@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T06:18:35.861Z",
+  "generated": "2026-12-24T15:31:09.516Z",
   "apps": [
     {
       "slug": "open-beacon",
@@ -23,9 +23,9 @@
       "label": "status:live",
       "status": "Live",
       "stage": "live",
-      "ascState": "READY_FOR_SALE",
-      "ascChecked": "2026-12-17",
-      "next": "Live on the App Store. Collect feedback and maintain.",
+      "ascState": "WAITING_FOR_REVIEW",
+      "ascChecked": "2026-12-24",
+      "next": "Await Apple review of version 1.1.0 (build 4).",
       "likes": 0,
       "store": {
         "url": "https://apps.apple.com/us/app/open-beacon-device-finder/id6823219881",
@@ -122,8 +122,8 @@
       "label": "status:live",
       "status": "Live",
       "stage": "live",
-      "ascState": "READY_FOR_SALE",
-      "ascChecked": "2026-10-25",
+      "ascState": "READY_FOR_REVIEW",
+      "ascChecked": "2026-12-24",
       "next": "Live on the App Store. Collect feedback and maintain.",
       "likes": 0,
       "store": {
@@ -188,9 +188,9 @@
       "label": "status:live",
       "status": "Live",
       "stage": "live",
-      "ascState": "READY_FOR_SALE",
-      "ascChecked": "2026-10-25",
-      "next": "Live on the App Store. Collect feedback and maintain.",
+      "ascState": "WAITING_FOR_REVIEW",
+      "ascChecked": "2026-12-24",
+      "next": "Await Apple review of version 1.1.0 (build 5).",
       "likes": 0,
       "store": {
         "url": "https://apps.apple.com/us/app/open-flashcards-study-cards/id6821626941",
@@ -223,9 +223,9 @@
       "label": "status:live",
       "status": "Live",
       "stage": "live",
-      "ascState": "READY_FOR_SALE",
-      "ascChecked": "2026-11-02",
-      "next": "Live on the App Store. Collect feedback and maintain.",
+      "ascState": "WAITING_FOR_REVIEW",
+      "ascChecked": "2026-12-24",
+      "next": "Await Apple review of version 1.1.0 (build 11).",
       "likes": 0,
       "store": {
         "url": "https://apps.apple.com/us/app/open-metronome-tempo-beats/id6821184769",
@@ -394,9 +394,9 @@
       "label": "status:live",
       "status": "Live",
       "stage": "live",
-      "ascState": "READY_FOR_SALE",
-      "ascChecked": "2026-12-17",
-      "next": "Live on the App Store. Collect feedback and maintain.",
+      "ascState": "WAITING_FOR_REVIEW",
+      "ascChecked": "2026-12-24",
+      "next": "Await Apple review of version 1.1.0 (build 11).",
       "likes": 0,
       "store": {
         "url": "https://apps.apple.com/us/app/open-tuner/id6822714309",
