@@ -62,8 +62,19 @@ const published = apps.filter(a => a.store || ['status:in-review', 'status:live'
 const out = new URL('../docs/apps.json', import.meta.url);
 let previous = {};
 try { previous = JSON.parse(readFileSync(out, 'utf8')); } catch {}
-const same = JSON.stringify(published) === JSON.stringify(previous.apps);
-writeFileSync(out, JSON.stringify({ generated: same ? previous.generated : new Date().toISOString(), apps: published }, null, 2) + '\n');
+
+// Which version of each app in docs/history.json the App Store serves right now. The home page
+// and /history/ use it to mark a new version live. A failed lookup keeps the last known answer.
+const history = JSON.parse(readFileSync(new URL('../docs/history.json', import.meta.url), 'utf8'));
+const versions = {};
+for (const app of history.apps) {
+  const store = await lookup(app.ascId);
+  const known = store ? { version: store.version, released: store.released } : previous.versions?.[app.ascId];
+  if (known) versions[app.ascId] = known;
+}
+
+const same = JSON.stringify([published, versions]) === JSON.stringify([previous.apps, previous.versions]);
+writeFileSync(out, JSON.stringify({ generated: same ? previous.generated : new Date().toISOString(), apps: published, versions }, null, 2) + '\n');
 
 const path = new URL('../README.md', import.meta.url);
 const rows = published.map(a => `| [${clean(a.name)}](${a.issueUrl}) | ${a.store ? `[Live](${a.store.url})` : a.status} |`);

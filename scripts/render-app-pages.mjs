@@ -169,8 +169,8 @@ for (const page of pageConfig.apps) {
   mkdirSync(dirname(output), { recursive: true });
   writeFileSync(output, render(page));
 }
-// Sitemap: the home page plus every app page and its support/privacy pages.
-const pages = ['', ...pageConfig.apps.flatMap(page => {
+// Sitemap: the home page, the history page, plus every app page and its support/privacy pages.
+const pages = ['', 'history/', ...pageConfig.apps.flatMap(page => {
   const meta = metaBySlug.get(page.slug);
   return [`${page.slug}/`, ...[meta.links?.support, meta.links?.privacy].filter(link => link && !/^https?:/.test(link))];
 })];

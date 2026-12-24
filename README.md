@@ -1,8 +1,10 @@
 # Open AppCo
 
-**Everyday apps. Built in public.**
+**The App Store benchmark for AI models.**
 
-We find useful apps buried under ads, subscriptions, and friction, and build plain alternatives.
+When a new AI model comes out, it rebuilds the iPhone apps we already have, invents new ones, and ships them to the App Store. Each app keeps a version for a set time before the next model gets a turn, and we publish what happens. The apps themselves stay simple: no ads, no accounts, no tracking.
+
+Version 1.1.0 of all 14 released apps, redesigned with Astra 6.3 ultra, went to Apple on December 24, 2026. It is the starting line. [Every version of every app](https://openappco.com/history/)
 
 **Open AppCo** is the project, app family, and public home. Its apps use direct
 names such as Open Piano, Open Noise, and Open Tally.

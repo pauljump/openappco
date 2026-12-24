@@ -111,21 +111,42 @@
   function render(data) {
     // In the order they shipped: app #1 first, then each day's new app (launchNumber is immutable).
     const apps = data.apps.slice().sort((a, b) => (a.launchNumber ?? Infinity) - (b.launchNumber ?? Infinity) || a.name.localeCompare(b.name));
-    $('#grid').innerHTML = apps.map(card).join('');
-    const count = s => apps.filter(a => s.includes(a.stage)).length;
-    $('#pipeline').innerHTML = [
-      ['apple', count(['submitted', 'changes']), 'Submitted', 'Waiting in Apple’s line'],
-      ['apple', count(['review', 'approved']), 'In review', 'Apple is looking at it'],
-      ['live', count(['live']), 'Live', 'On the App Store']
-    ].map(([c, n, l, s]) => `<div class="pipe ${c}"><b>${n}</b><span>${l}</span><small>${s}</small></div>`).join('');
+    const waiting = apps.filter(a => a.stage !== 'live' && !a.store);
+    $('#grid').innerHTML = waiting.map(card).join('');
+    $('#not-out').hidden = !waiting.length;
     if (data.generated) $('#updated').textContent = 'Status as of ' + new Date(data.generated).toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + '.';
     const chips = apps.filter(a => a.origin).map(a => `<div class="quote-chip"><span class="stars1">★☆☆☆☆</span><q>${esc(a.origin.quote)}</q><small>${esc(a.origin.source)}</small></div>`).join('');
     $('#heard').innerHTML = chips.repeat(3);
   }
 
+  /* ---------- the 14 apps and their versions (history.json, status from apps.json) ---------- */
+  const day = d => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+  function renderHistory(history, versions = {}) {
+    const isOut = a => window.oacVersionAtLeast(versions[a.ascId]?.version, history.run.version);
+    $('#history-grid').innerHTML = history.apps.map(a => {
+      const out = isOut(a), last = a.events[a.events.length - 1];
+      const marks = a.events.filter((e, i) => !i || e.kind !== 'submitted' || e === last);
+      const dots = marks.map(e => `<i class="${e === last && !out ? 'now' : e.kind === 'changes' ? 'back' : e.kind === 'submitted' && e !== last ? 'sent' : 'out'}"></i>`).join('');
+      const icon = a.icon ? `<img src="${esc(a.icon)}" alt="" loading="lazy">` : `<span class="t-icon">${esc(a.name.replace('Open ', '')[0])}</span>`;
+      return `<article class="card story-card">
+        <div class="body">
+          <div class="app-head">${icon}<h3><a href="history/#${esc(a.slug)}">${esc(a.name)}</a></h3></div>
+          <p class="tagline">${esc(a.job)}</p>
+          <div class="track" aria-hidden="true">${dots}</div>
+          <p class="track-dates"><span>${day(a.events[0].date)}</span><span>${out ? `${esc(history.run.version)} is out` : `${esc(history.run.version)} at Apple`}</span></p>
+          <p class="state">${esc(a.summary)}</p>
+          <div class="card-foot"><a href="history/#${esc(a.slug)}">Its history</a><a class="get store" href="${esc(a.store)}" rel="noopener">Get the app</a></div>
+        </div></article>`;
+    }).join('');
+    const live = history.apps.filter(isOut).length;
+    $('#run-live').textContent = `${live} of ${history.apps.length}`;
+  }
+
   // apps.json is rendered by the status workflow; the live GitHub read refreshes
   // 👍 counts and catches label changes between workflow runs.
+  const history = fetch('history.json', { cache: 'no-cache' }).then(r => r.json());
   fetch('apps.json', { cache: 'no-cache' }).then(r => r.json()).then(data => {
+    history.then(h => renderHistory(h, data.versions)).catch(() => { $('#history-grid').innerHTML = '<p class="loading"><a href="history/">Read every app’s history.</a></p>'; });
     render(data);
     fetch(`https://api.github.com/repos/${REPO}/issues?labels=app&state=open&per_page=100`, { signal: AbortSignal.timeout(6000) })
       .then(r => r.ok ? r.json() : Promise.reject())
@@ -143,5 +164,5 @@
         }
         if (changed) render(data);
       }).catch(() => {});
-  }).catch(() => { $('#grid').innerHTML = '<p class="loading">The board is on <a href="https://github.com/pauljump/openappco">GitHub</a>.</p>'; });
+  }).catch(() => { history.then(h => renderHistory(h)).catch(() => {}); $('#not-out').hidden = false; $('#grid').innerHTML = '<p class="loading">The board is on <a href="https://github.com/pauljump/openappco">GitHub</a>.</p>'; });
 })();

@@ -23,6 +23,12 @@ The hourly status workflow runs the first two commands after refreshing `docs/ap
 page gets a current static fallback while `docs/app-page.js` also refreshes status in the browser.
 The `--post` form prints the ready-to-paste daily X copy and always links to the app page.
 
+## App history
+
+`docs/history.json` lists every version of every released app: dates (UTC), what changed, and pictures of how it used to look. It is written by hand. After an edit run `node scripts/render-history.mjs`, which writes `docs/history/index.html`; the home page reads the JSON directly. Name the model on a version only when it is known. Never publish Apple's messages or guideline numbers there.
+
+`sync-apps.mjs` records which version of each app the App Store serves under `versions` in `docs/apps.json`, so the home page and `/history/` mark `run.version` live without an edit.
+
 ## What ships next
 
 Nothing upcoming is published. The site and README list an app only once it is submitted to Apple (`status:in-review`) or live. The goal is one new app a day, chosen day-of: run `node open-suite/scripts/today.mjs` in the factory repo for a private shortlist ranked by severity of one-star reviews (`scripts/severity.mjs`: 8 harm, 4 blocked, 2 ads/nags, 1 other), with built prototypes listed first because they ship fastest.
