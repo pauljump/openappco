@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T07:00:34.973Z",
+  "generated": "2026-12-25T07:30:32.717Z",
   "apps": [
     {
       "slug": "open-beacon",
@@ -229,8 +229,8 @@
       "likes": 0,
       "store": {
         "url": "https://apps.apple.com/us/app/open-metronome-tempo-beats/id6821184769",
-        "version": "1.1.0",
-        "released": "2026-12-25T05:55:16Z"
+        "version": "1.0.0",
+        "released": "2026-11-02T05:48:17Z"
       },
       "hasShot": true,
       "hasIcon": true
@@ -417,8 +417,8 @@
       "released": "2026-10-25T19:49:44Z"
     },
     "6821184769": {
-      "version": "1.1.0",
-      "released": "2026-12-25T05:55:16Z"
+      "version": "1.0.0",
+      "released": "2026-11-02T05:48:17Z"
     },
     "6821446626": {
       "version": "1.0.2",
