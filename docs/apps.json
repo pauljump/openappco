@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T11:00:33.020Z",
+  "generated": "2026-12-25T11:30:32.992Z",
   "apps": [
     {
       "slug": "open-beacon",
@@ -194,8 +194,8 @@
       "likes": 0,
       "store": {
         "url": "https://apps.apple.com/us/app/open-flashcards-study-cards/id6821626941",
-        "version": "1.1.0",
-        "released": "2026-12-25T05:27:19Z"
+        "version": "1.0.1",
+        "released": "2026-10-25T19:50:44Z"
       },
       "hasShot": true,
       "hasIcon": true
@@ -425,8 +425,8 @@
       "released": "2026-10-25T19:48:14Z"
     },
     "6821626941": {
-      "version": "1.1.0",
-      "released": "2026-12-25T05:27:19Z"
+      "version": "1.0.1",
+      "released": "2026-10-25T19:50:44Z"
     },
     "6822322830": {
       "version": "1.0.1",
