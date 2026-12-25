@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T15:30:32.649Z",
+  "generated": "2026-12-25T16:00:40.529Z",
   "apps": [
     {
       "slug": "open-beacon",
@@ -29,8 +29,8 @@
       "likes": 0,
       "store": {
         "url": "https://apps.apple.com/us/app/open-beacon-device-finder/id6823219881",
-        "version": "1.1.0",
-        "released": "2026-12-25T05:32:56Z"
+        "version": "1.0.0",
+        "released": "2026-12-18T02:03:37Z"
       },
       "hasShot": true,
       "hasIcon": true
@@ -64,8 +64,8 @@
       "likes": 0,
       "store": {
         "url": "https://apps.apple.com/us/app/open-breath-breathing-timer/id6821446626",
-        "version": "1.1.0",
-        "released": "2026-12-25T05:23:36Z"
+        "version": "1.0.2",
+        "released": "2026-10-25T19:48:14Z"
       },
       "hasShot": true,
       "hasIcon": true
@@ -128,8 +128,8 @@
       "likes": 0,
       "store": {
         "url": "https://apps.apple.com/us/app/open-dice-roller-simulator/id6822451773",
-        "version": "1.1.0",
-        "released": "2026-12-25T05:27:51Z"
+        "version": "1.0.1",
+        "released": "2026-10-25T23:09:02Z"
       },
       "hasShot": true,
       "hasIcon": true
@@ -194,8 +194,8 @@
       "likes": 0,
       "store": {
         "url": "https://apps.apple.com/us/app/open-flashcards-study-cards/id6821626941",
-        "version": "1.1.0",
-        "released": "2026-12-25T05:27:19Z"
+        "version": "1.0.1",
+        "released": "2026-10-25T19:50:44Z"
       },
       "hasShot": true,
       "hasIcon": true
@@ -229,8 +229,8 @@
       "likes": 0,
       "store": {
         "url": "https://apps.apple.com/us/app/open-metronome-tempo-beats/id6821184769",
-        "version": "1.1.0",
-        "released": "2026-12-25T05:55:16Z"
+        "version": "1.0.0",
+        "released": "2026-11-02T05:48:17Z"
       },
       "hasShot": true,
       "hasIcon": true
@@ -331,8 +331,8 @@
       "likes": 0,
       "store": {
         "url": "https://apps.apple.com/us/app/open-reader-epub-pdf/id6822322830",
-        "version": "1.1.0",
-        "released": "2026-12-25T05:28:25Z"
+        "version": "1.0.1",
+        "released": "2026-10-25T19:48:58Z"
       },
       "hasShot": true,
       "hasIcon": true
@@ -366,8 +366,8 @@
       "likes": 0,
       "store": {
         "url": "https://apps.apple.com/us/app/open-tally-counter-clicker/id6820183055",
-        "version": "1.1.0",
-        "released": "2026-12-25T05:21:23Z"
+        "version": "1.0.2",
+        "released": "2026-10-25T19:49:44Z"
       },
       "hasShot": true,
       "hasIcon": true
@@ -400,8 +400,8 @@
       "likes": 0,
       "store": {
         "url": "https://apps.apple.com/us/app/open-tuner/id6822714309",
-        "version": "1.1.0",
-        "released": "2026-12-25T05:26:54Z"
+        "version": "1.0.0",
+        "released": "2026-12-17T11:20:51Z"
       },
       "hasShot": true,
       "hasIcon": true
@@ -413,36 +413,36 @@
       "released": "2026-11-02T21:06:51Z"
     },
     "6820183055": {
-      "version": "1.1.0",
-      "released": "2026-12-25T05:21:23Z"
+      "version": "1.0.2",
+      "released": "2026-10-25T19:49:44Z"
     },
     "6821184769": {
-      "version": "1.1.0",
-      "released": "2026-12-25T05:55:16Z"
+      "version": "1.0.0",
+      "released": "2026-11-02T05:48:17Z"
     },
     "6821446626": {
-      "version": "1.1.0",
-      "released": "2026-12-25T05:23:36Z"
+      "version": "1.0.2",
+      "released": "2026-10-25T19:48:14Z"
     },
     "6821626941": {
-      "version": "1.1.0",
-      "released": "2026-12-25T05:27:19Z"
+      "version": "1.0.1",
+      "released": "2026-10-25T19:50:44Z"
     },
     "6822322830": {
-      "version": "1.1.0",
-      "released": "2026-12-25T05:28:25Z"
+      "version": "1.0.1",
+      "released": "2026-10-25T19:48:58Z"
     },
     "6822451773": {
-      "version": "1.1.0",
-      "released": "2026-12-25T05:27:51Z"
+      "version": "1.0.1",
+      "released": "2026-10-25T23:09:02Z"
     },
     "6822714309": {
-      "version": "1.1.0",
-      "released": "2026-12-25T05:26:54Z"
+      "version": "1.0.0",
+      "released": "2026-12-17T11:20:51Z"
     },
     "6823219881": {
-      "version": "1.1.0",
-      "released": "2026-12-25T05:32:56Z"
+      "version": "1.0.0",
+      "released": "2026-12-18T02:03:37Z"
     },
     "6828268159": {
       "version": "1.0",
