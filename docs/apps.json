@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T16:01:07.065Z",
+  "generated": "2026-12-25T05:00:54.949Z",
   "apps": [
     {
       "slug": "open-beacon",
@@ -24,7 +24,7 @@
       "status": "Live",
       "stage": "live",
       "ascState": "WAITING_FOR_REVIEW",
-      "ascChecked": "2026-12-24",
+      "ascChecked": "2026-12-25",
       "next": "Await Apple review of version 1.1.0 (build 4).",
       "likes": 0,
       "store": {
@@ -59,7 +59,7 @@
       "status": "Live",
       "stage": "live",
       "ascState": "WAITING_FOR_REVIEW",
-      "ascChecked": "2026-12-24",
+      "ascChecked": "2026-12-25",
       "next": "Await Apple review of version 1.1.0 (build 13).",
       "likes": 0,
       "store": {
@@ -123,7 +123,7 @@
       "status": "Live",
       "stage": "live",
       "ascState": "WAITING_FOR_REVIEW",
-      "ascChecked": "2026-12-24",
+      "ascChecked": "2026-12-25",
       "next": "Await Apple review of version 1.1.0 (build 4).",
       "likes": 0,
       "store": {
@@ -189,7 +189,7 @@
       "status": "Live",
       "stage": "live",
       "ascState": "WAITING_FOR_REVIEW",
-      "ascChecked": "2026-12-24",
+      "ascChecked": "2026-12-25",
       "next": "Await Apple review of version 1.1.0 (build 5).",
       "likes": 0,
       "store": {
@@ -224,7 +224,7 @@
       "status": "Live",
       "stage": "live",
       "ascState": "WAITING_FOR_REVIEW",
-      "ascChecked": "2026-12-24",
+      "ascChecked": "2026-12-25",
       "next": "Await Apple review of version 1.1.0 (build 11).",
       "likes": 0,
       "store": {
@@ -291,7 +291,7 @@
       "status": "Live",
       "stage": "live",
       "ascState": "WAITING_FOR_REVIEW",
-      "ascChecked": "2026-12-24",
+      "ascChecked": "2026-12-25",
       "next": "Await Apple review of version 1.1.0 (build 12).",
       "likes": 0,
       "store": {
@@ -326,7 +326,7 @@
       "status": "Live",
       "stage": "live",
       "ascState": "WAITING_FOR_REVIEW",
-      "ascChecked": "2026-12-24",
+      "ascChecked": "2026-12-25",
       "next": "Await Apple review of version 1.1.0 (build 5).",
       "likes": 0,
       "store": {
@@ -361,7 +361,7 @@
       "status": "Live",
       "stage": "live",
       "ascState": "WAITING_FOR_REVIEW",
-      "ascChecked": "2026-12-24",
+      "ascChecked": "2026-12-25",
       "next": "Await Apple review of version 1.1.0 (build 9).",
       "likes": 0,
       "store": {
@@ -395,7 +395,7 @@
       "status": "Live",
       "stage": "live",
       "ascState": "WAITING_FOR_REVIEW",
-      "ascChecked": "2026-12-24",
+      "ascChecked": "2026-12-25",
       "next": "Await Apple review of version 1.1.0 (build 11).",
       "likes": 0,
       "store": {
