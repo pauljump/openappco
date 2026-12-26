@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25T20:01:07.365Z",
+  "generated": "2026-12-26T00:06:12.870Z",
   "apps": [
     {
       "slug": "open-beacon",
@@ -128,8 +128,8 @@
       "likes": 0,
       "store": {
         "url": "https://apps.apple.com/us/app/open-dice-roller-simulator/id6822451773",
-        "version": "1.0.1",
-        "released": "2026-10-25T23:09:02Z"
+        "version": "1.1.0",
+        "released": "2026-12-25T05:27:51Z"
       },
       "hasShot": true,
       "hasIcon": true
@@ -433,8 +433,8 @@
       "released": "2026-12-25T05:28:25Z"
     },
     "6822451773": {
-      "version": "1.0.1",
-      "released": "2026-10-25T23:09:02Z"
+      "version": "1.1.0",
+      "released": "2026-12-25T05:27:51Z"
     },
     "6822714309": {
       "version": "1.1.0",
@@ -457,12 +457,12 @@
       "released": "2026-12-25T05:21:15Z"
     },
     "6832262658": {
-      "version": "1.0.0",
-      "released": "2026-12-12T16:56:27Z"
+      "version": "1.1.0",
+      "released": "2026-12-25T05:23:40Z"
     },
     "6831038546": {
-      "version": "1.0.0",
-      "released": "2026-12-12T16:53:21Z"
+      "version": "1.1.0",
+      "released": "2026-12-25T05:25:10Z"
     }
   }
 }
